@@ -106,7 +106,7 @@ importers:
         version: 18.3.7(@types/react@18.3.28)
       '@yyc3/ai-hub':
         specifier: ^1.4.3
-        version: 1.4.3(ollama@0.6.4)(openai@7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7))
+        version: 1.4.3(ollama@0.6.4)(openai@7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7))
       '@yyc3/core':
         specifier: ^1.4.0
         version: 1.5.0
@@ -126,11 +126,11 @@ importers:
         specifier: ^1.4.2
         version: 1.4.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@yyc3/ui':
-        specifier: ^2.1.2
-        version: 2.1.2(@sinclair/typebox@0.34.52)(@standard-schema/spec@1.1.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(next@15.5.29(@babel/core@7.29.13(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@22.19.17)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(tsx@4.23.15)(yaml@2.8.3))
+        specifier: ^2.1.3
+        version: 2.1.3(@sinclair/typebox@0.34.52)(@standard-schema/spec@1.1.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(next@15.5.29(@babel/core@7.29.13(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@22.19.17)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(tsx@4.23.15)(yaml@2.8.3))
       autoprefixer:
-        specifier: ^10.7.0
-        version: 10.7.0(postcss@8.5.33)
+        specifier: ^10.7.1
+        version: 10.7.1(postcss@8.5.33)
       bcryptjs:
         specifier: ^3.0.3
         version: 3.0.3
@@ -187,10 +187,10 @@ importers:
         version: 7.92.0(@types/react@18.3.28)(react@18.3.1)
       react-resizable-panels:
         specifier: latest
-        version: 4.24.3(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 4.27.0(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       recharts:
         specifier: latest
-        version: 3.11.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1)(redux@5.0.1)
+        version: 3.11.3(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1)(redux@5.0.1)
       socket.io:
         specifier: ^4.8.4
         version: 4.8.4(supports-color@8.1.1)
@@ -207,8 +207,8 @@ importers:
         specifier: latest
         version: 1.1.2(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       ws:
-        specifier: ^8.23.0
-        version: 8.23.0
+        specifier: ^8.23.1
+        version: 8.23.1
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -293,7 +293,7 @@ importers:
         version: 15.5.2(supports-color@8.1.1)
       openai:
         specifier: ^7.61.0
-        version: 7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7)
+        version: 7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7)
       postcss:
         specifier: ^8.5
         version: 8.5.33
@@ -323,7 +323,7 @@ importers:
         version: 0.6.4
       openai:
         specifier: '>=4.0.0'
-        version: 7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7)
+        version: 7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -5118,8 +5118,8 @@ packages:
       react: ^18 || ^19
       react-dom: ^18 || ^19
 
-  '@yyc3/ui@2.1.2':
-    resolution: {integrity: sha512-W/gcPVwELyXJMePNkuQa+DDWz6cFZiUprCtOPL+4M/41bRaEcFUiI0TiyjlnpcEeGVHUaB8yKdIZcl39T30wsQ==}
+  '@yyc3/ui@2.1.3':
+    resolution: {integrity: sha512-xNxNVaC7yxo1v6TPWvFoaHbr3CqH3sQXAeec2fKURG9lVsXs21URcctatlw/qCbriCeoPMu/t2yCfqWh29sKyQ==}
     peerDependencies:
       next: ^15.0.0
       react: ^19
@@ -5324,8 +5324,8 @@ packages:
   atomically@2.1.1:
     resolution: {integrity: sha512-P4w9o2dqARji6P7MHprklbfiArZAWvo07yW7qs3pdljb3BWr12FIB7W+p0zJiuiVsUpRO0iZn1kFFcpPegg0tQ==}
 
-  autoprefixer@10.7.0:
-    resolution: {integrity: sha512-M4rWhYFPp8YSAfqLDT/wRN9trfe/Z/aZLPxrLQJUQRTPrChss2T+hmgaV5770J52bLuGOMzt6Hjl8tEb6YWv5Q==}
+  autoprefixer@10.7.1:
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
@@ -5506,6 +5506,9 @@ packages:
 
   caniuse-lite@1.0.30001826:
     resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==}
+
+  caniuse-lite@1.0.30001829:
+    resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -8560,8 +8563,8 @@ packages:
       react: ^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
 
-  react-resizable-panels@4.24.3:
-    resolution: {integrity: sha512-KagdTE+EJh/BmYqYDgnWGmYP4c9FEo4QKROxaAvI0QiwW3lUClyDvI8saYZLOZl71I0VP8J0e+teRWNUlYRJnA==}
+  react-resizable-panels@4.27.0:
+    resolution: {integrity: sha512-Vx1iV27gJ3P0yYTJPWMlrVw/k8DUGKGossvM+igzfr5Hia4zeVHoC9EalqU/v+BCmFYBxmIdDXbp6W84HX1q3w==}
     peerDependencies:
       '@types/react': ^18.2.6 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -8630,8 +8633,8 @@ packages:
       react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  recharts@3.11.1:
-    resolution: {integrity: sha512-3XYqpdvpOYRDbi6NUMUEStTRXLmSmw9GJ/cp3xGbACLt+0PEa5CnWfg5Wi4VN7YLtVA5/hJiIhNPoxntWaTY/g==}
+  recharts@3.11.3:
+    resolution: {integrity: sha512-W/ofl60Bw7Catpq1RkAHqHTbYCddYj4zDno/ay4HOy4vYd3rvD+RmwFifNbs3XaU5s8Exbv2w5iLERBeCCrLeQ==}
     engines: {node: '>=18'}
     peerDependencies:
       '@types/react': '*'
@@ -9552,8 +9555,8 @@ packages:
   victory-vendor@36.9.2:
     resolution: {integrity: sha512-PnpQQMuxlwYdocC8fIJqVXvkeViHYzotI+NJrCuav0ZYFoq912ZHBk3mCeuj+5/VpodOjPe1z0Fk2ihgzlXqjQ==}
 
-  victory-vendor@37.3.6:
-    resolution: {integrity: sha512-SbPDPdDBYp+5MJHhBCAyI7wKM3d5ivekigc2Dk2s7pgbZ9wIgIBYGVw4zGHBml/qTFbexrofXW6Gu4noGxrOwQ==}
+  victory-vendor@38.1.1:
+    resolution: {integrity: sha512-noEFohUwHCd21U8wbPsUqPk1K3w3N1XvdH9UNffEvI3gQdZb6JTKhILbCXLPRorGGubk0C6Da3yXbc2xUEWYgg==}
 
   vite@5.4.21:
     resolution: {integrity: sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==}
@@ -9888,8 +9891,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -14113,14 +14116,14 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@yyc3/ai-hub@1.4.3(ollama@0.6.4)(openai@7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7))':
+  '@yyc3/ai-hub@1.4.3(ollama@0.6.4)(openai@7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7))':
     dependencies:
       '@yyc3/core': 1.5.0
       eventemitter3: 5.0.4
       zod: 3.25.76
     optionalDependencies:
       ollama: 0.6.4
-      openai: 7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7)
+      openai: 7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7)
 
   '@yyc3/core@1.5.0':
     dependencies:
@@ -14157,7 +14160,7 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@yyc3/ui@2.1.2(@sinclair/typebox@0.34.52)(@standard-schema/spec@1.1.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(next@15.5.29(@babel/core@7.29.13(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@22.19.17)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(tsx@4.23.15)(yaml@2.8.3))':
+  '@yyc3/ui@2.1.3(@sinclair/typebox@0.34.52)(@standard-schema/spec@1.1.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(next@15.5.29(@babel/core@7.29.13(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@22.19.17)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(tsx@4.23.15)(yaml@2.8.3))':
     dependencies:
       '@hookform/resolvers': 5.9.2(@sinclair/typebox@0.34.52)(@standard-schema/spec@1.1.0)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.92.0(@types/react@18.3.28)(react@18.3.1))(zod@4.6.7)
       '@radix-ui/react-accordion': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -14463,10 +14466,10 @@ snapshots:
       stubborn-fs: 2.0.0
       when-exit: 2.1.5
 
-  autoprefixer@10.7.0(postcss@8.5.33):
+  autoprefixer@10.7.1(postcss@8.5.33):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001826
+      caniuse-lite: 1.0.30001829
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.33
@@ -14618,7 +14621,7 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.38
-      caniuse-lite: 1.0.30001826
+      caniuse-lite: 1.0.30001829
       electron-to-chromium: 1.5.491
       node-releases: 2.0.65
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
@@ -14683,6 +14686,8 @@ snapshots:
   camelcase@6.3.0: {}
 
   caniuse-lite@1.0.30001826: {}
+
+  caniuse-lite@1.0.30001829: {}
 
   ccount@2.0.1: {}
 
@@ -15248,7 +15253,7 @@ snapshots:
       cors: 2.8.6
       debug: 4.4.3(supports-color@8.1.1)
       engine.io-parser: 5.2.3
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -17151,7 +17156,7 @@ snapshots:
       whatwg-encoding: 2.0.0
       whatwg-mimetype: 3.0.0
       whatwg-url: 11.0.0
-      ws: 8.23.0
+      ws: 8.23.1
       xml-name-validator: 4.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -17865,10 +17870,10 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@7.61.0(undici@7.30.2)(ws@8.23.0)(zod@4.6.7):
+  openai@7.61.0(undici@7.30.2)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       undici: 7.30.2
-      ws: 8.23.0
+      ws: 8.23.1
       zod: 4.6.7
 
   opener@1.5.2: {}
@@ -18219,7 +18224,7 @@ snapshots:
       devtools-protocol: 0.0.1717327
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -18398,7 +18403,7 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  react-resizable-panels@4.24.3(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-resizable-panels@4.27.0(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -18477,10 +18482,9 @@ snapshots:
       tiny-invariant: 1.3.3
       victory-vendor: 36.9.2
 
-  recharts@3.11.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1)(redux@5.0.1):
+  recharts@3.11.3(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react-is@19.3.1)(react@18.3.1)(redux@5.0.1):
     dependencies:
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@18.3.28)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
-      clsx: 2.1.1
       decimal.js-light: 2.5.1
       es-toolkit: 1.46.0
       eventemitter3: 5.0.4
@@ -18492,7 +18496,7 @@ snapshots:
       reselect: 5.2.0
       tiny-invariant: 1.3.3
       use-sync-external-store: 1.6.0(react@18.3.1)
-      victory-vendor: 37.3.6
+      victory-vendor: 38.1.1
     optionalDependencies:
       '@types/react': 18.3.28
     transitivePeerDependencies:
@@ -19609,7 +19613,7 @@ snapshots:
       d3-time: 3.1.0
       d3-timer: 3.0.1
 
-  victory-vendor@37.3.6:
+  victory-vendor@38.1.1:
     dependencies:
       '@types/d3-array': 3.2.2
       '@types/d3-ease': 3.0.2
@@ -20004,7 +20008,7 @@ snapshots:
 
   ws@8.18.3: {}
 
-  ws@8.23.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@0.1.0:
     dependencies:
